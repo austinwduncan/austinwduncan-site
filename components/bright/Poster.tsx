@@ -13,7 +13,7 @@ import { optimizedImg } from "@/lib/img";
 const DISPLAY = "var(--font-bebas), var(--font-cmg), sans-serif";
 
 export function artFor(s: Pick<Sermon, "heroStillUrl" | "artworkUrl" | "seriesArtworkUrl">): string | undefined {
-  return s.heroStillUrl ?? s.artworkUrl ?? s.seriesArtworkUrl ?? undefined;
+  return s.artworkUrl ?? s.heroStillUrl ?? s.seriesArtworkUrl ?? undefined;
 }
 
 export function Poster({
@@ -29,11 +29,11 @@ export function Poster({
   lazy?: boolean;
 }) {
   /*
-    The still chosen in the builder comes first, framed exactly as it was
-    edited there: focal point on the face, target position and zoom. Artwork
-    is the fallback and is shown whole.
+    Sermon artwork comes first (it carries the title) and is shown whole.
+    Without artwork, the still chosen in the builder is framed exactly as it
+    was edited there: focal point on the face, target position and zoom.
   */
-  if (piece.heroStillUrl) {
+  if (!piece.artworkUrl && piece.heroStillUrl) {
     return (
       <span className={`relative block aspect-video w-full overflow-hidden ${className}`} style={{ background: "#262D31" }}>
         <FramedImage

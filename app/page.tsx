@@ -303,8 +303,8 @@ async function loadLibrary(): Promise<{ pieces: Sermon[]; series: Series[] }> {
 /* The old frontmatter.image, resolved from what a piece carries now. */
 function imageFor(p: Sermon): string | undefined {
   return (
-    p.heroStillUrl ??
     p.artworkUrl ??
+    p.heroStillUrl ??
     p.seriesArtworkUrl ??
     undefined
   )
