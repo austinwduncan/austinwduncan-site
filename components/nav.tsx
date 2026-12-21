@@ -17,14 +17,15 @@ type NavLink = {
 }
 
 /*
-  Four doors. A first time visitor wants to know who this is, hear him preach,
-  and see how he teaches through a book. Everything else (Word for Word,
-  Exegetica, Forum & Pulpit, the book Library, Browse) lives in the footer.
+  Three doors for now. A first time visitor wants to know who this is and hear
+  him preach. Series (the written teaching, Word for Word, Exegetica, Forum &
+  Pulpit) is out of the header for the time being at Austin's request; to
+  bring it back, restore { href: '/series', label: 'Series' } after Sermons.
+  Everything else (the book Library, Browse) lives in the footer.
 */
 const navLinks: NavLink[] = [
   { href: '/', label: 'Home', exact: true },
   { href: '/sermons', label: 'Sermons' },
-  { href: '/series', label: 'Series' },
   { href: '/about', label: 'About' },
 ]
 

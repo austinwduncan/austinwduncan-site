@@ -84,8 +84,10 @@ small text on white: use `#4F6B84` there.
 ## Audience right now
 
 Austin is interviewing for a senior pastor position. Judge every public page
-by what a search committee member sees first. The nav is four items (Home,
-Sermons, Series, About); everything else lives in the footer. Sermons, Word
+by what a search committee member sees first. The nav is three items for now
+(Home, Sermons, About): Series was pulled from the header in December 2026 at
+Austin's request, as a temporary hide of the non-sermon writing. Do not put it
+back unless he asks. Everything else lives in the footer. Sermons, Word
 for Word, Forum & Pulpit and Exegetica share one bright list page
 (`components/bright/CategoryList.tsx`). `/series` groups Teaching series
 (newest first; a series with no "Ends on" date is labelled still being
